@@ -132,6 +132,7 @@ def download_with_choice(url):
 				'merge_output_format': 'mp4', # Tells yt-dlp to use FFmpeg to glue them
 				'outtmpl': output_path,
 				'progress_hooks': [lambda d: download_hook(d, output_filename)],
+				'cookiefile': cfg.COOKIE_FILE,  # <-- ADD THIS LINE
 			}
 
 			with yt_dlp.YoutubeDL(ydl_opts_download) as ydl2:
