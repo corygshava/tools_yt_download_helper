@@ -38,5 +38,6 @@ def gen_opts_options():
         'quiet': True,
         'format': 'bestvideo+bestaudio/best',  # Allows seeing combined and mergeable formats
         'noplaylist': True,
-        'cookiefile': 'cookies.txt',           # Prevents 403 / DPAPI errors
+        'cookiefile': COOKIE_FILE,           # Prevents 403 / DPAPI errors
+        'js-runtimes': ['deno'],
     }
